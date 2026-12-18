@@ -16,6 +16,9 @@ from task_manager.db import TaskStore
 mcp = FastMCP(
     "task-manager",
     instructions="Create, list, search, complete and delete tasks in a personal task list.",
+    transport_security=TransportSecuritySettings(
+        enable_dns_rebinding_protection=False,
+    ),
 )
 store = TaskStore()
 
