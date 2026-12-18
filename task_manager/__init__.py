@@ -1,0 +1,1 @@
+"""Personal task manager exposed as an MCP server."""
