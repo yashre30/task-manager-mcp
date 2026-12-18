@@ -247,7 +247,3 @@ python -c "import secrets; print(secrets.token_urlsafe(32))"
 - Use HTTPS in production. Most hosting platforms provide it automatically.
 - Use a long random key outside of local testing.
 - This is a single-user design. Everyone with the key sees the same task list.
-
-## License
-
-Add a license file if you plan to share the code publicly.
